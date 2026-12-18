@@ -95,7 +95,7 @@ html{scroll-behavior:smooth}
 .map{display:block;width:100%;height:230px;border:1.5px solid var(--gold);border-radius:8px;margin-top:16px}
 .arch-photo{position:relative;width:min(78%,260px);aspect-ratio:3/4;margin:10px auto 34px;border:2px solid var(--gold);border-radius:999px 999px 0 0;overflow:hidden;box-shadow:0 0 0 6px var(--bg),0 0 0 7.5px var(--gold);background:var(--pat),linear-gradient(135deg,#4a0f22,#2e0813)}
 .arch-photo::before{content:"K & P";position:absolute;inset:0;display:grid;place-items:center;font:400 3rem "Pinyon Script",cursive;color:rgba(217,173,91,.55)}
-.arch-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.arch-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:10% center;display:block}
 .story p{text-align:center;max-width:30em;margin:0 auto;font-size:1.25rem}
 .sig{text-align:center;font:400 2.2rem "Pinyon Script",cursive;color:var(--gold);margin-top:14px}
 .tools{position:fixed;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:60;display:flex;gap:8px}
@@ -298,6 +298,7 @@ footer .sig{color:#f0c978;text-shadow:0 1px 0 #2a1420}
 .tl li:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 footer{padding-top:62px;border-top:1px solid rgba(208,162,87,.65)}
 footer .sig{margin:20px 0 12px}
+.hashtag{display:block;margin:40px auto 0;padding:0;color:#6e1f3d;font:600 2.2rem/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:.1em;text-align:center}
 .rv.in .orn i{animation:ornDiamond .8s ease .15s both}
 @keyframes ornDiamond{from{transform:rotate(45deg) scale(.35);opacity:0}to{transform:rotate(45deg) scale(1);opacity:1}}
 @media (prefers-reduced-motion:reduce){.tools #mus[aria-pressed="true"] span,.rv.in .orn i{animation:none}}
@@ -350,7 +351,7 @@ footer{position:relative;isolation:isolate;box-shadow:none!important;clip-path:n
 
 <section class="rv story">
   <div class="floral-corner floral-calendula" aria-hidden="true"><b>✺</b><i></i></div><div class="chapter-kicker" data-i="storyKicker">How it began</div><h2 data-i="story">Our beginning</h2><div class="orn"><i></i></div>
-  <div class="arch-photo"><img src="story.jpg" alt="Khush and Palkan" onerror="this.style.display='none'"></div>
+  <div class="arch-photo"><img src="BeginingImage.png" alt="Illustrated portrait of Khush and Palkan" onerror="this.style.display='none'"></div>
   <p data-i="storyp">Two people, one story. What began as a simple hello grew into friendship, and friendship into a promise. On 31 January 2027, surrounded by our families and your blessings, we begin our forever together.</p>
   <div class="sig">Khush &amp; Palkan</div>
 </section>
@@ -370,13 +371,14 @@ footer{position:relative;isolation:isolate;box-shadow:none!important;clip-path:n
 <section class="rv">
   <div class="floral-corner floral-calendula" aria-hidden="true"><b>✺</b><i></i></div><div class="chapter-kicker" data-i="countKicker">The days are drawing near</div><h2 data-i="count">Until we celebrate</h2><div class="orn"><i></i></div>
   <div class="cd" id="cd"><div><b>–</b><span data-i="days">days</span></div><div><b>–</b><span data-i="hours">hours</span></div><div><b>–</b><span data-i="minutes">minutes</span></div><div><b>–</b><span data-i="seconds">seconds</span></div></div>
+  <div class="hashtag" translate="no">#KhushयोंKePal</div>
 </section>
 
 <footer class="rv">
   <div class="orn"><i></i></div>
   <div class="floral-corner floral-dahlia" aria-hidden="true"><b>❋</b><i></i></div>
   <div class="sig" data-i="see">See you there…</div>
-  <div class="muted"><span data-i="footer1">We can’t wait to celebrate with you.</span><br><span data-i="footer2">With love, the Virmani and Gupta families</span><br><span data-i="call">Call</span> <a href="tel:+919582421360">+91 95824 21360</a></div>
+  <div class="muted"><span data-i="footer1">We can’t wait to celebrate with you.</span><br><span data-i="footer2">With love, the Virmani and Gupta families</span><br><span data-i="call">Contact :</span> <a href="tel:+919582421360">+91 95824 21360</a></div>
 </footer>
 
 <script>
@@ -404,7 +406,7 @@ function startMusic(){if(on)return;if(synth){synthStart();return}on=true;ui();va
 function stopMusic(){on=false;au.pause();clearInterval(timer);ui()}
 var L='en';window.inviteLang=L;function ui(){var b=$('#mus'),label=L==='hi'?(on?'संगीत चालू':'संगीत बंद'):(on?'Music on':'Music off');b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',label);b.title=label}
 $('#mus').onclick=function(){on?stopMusic():startMusic()};
-var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'आपको अपने विवाह समारोह में आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'दोनों परिवारों के साथ',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो लोग, एक कहानी। एक साधारण मुलाक़ात दोस्ती बनी, और दोस्ती एक वादा। 31 जनवरी 2027 को, अपने परिवारों और आपके आशीर्वाद के साथ, हम अपना जीवन साथ शुरू करेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',wedding:'विवाह',weddingTime:'रविवार, 31 जनवरी · दोपहर 2:00 बजे',polaris:'हॉल: पोलारिस',reception:'रिसेप्शन',receptionTime:'रविवार, 31 जनवरी · शाम 7:00 बजे',polaris2:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',call:'कॉल करें'}};
+var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'आपको अपने विवाह समारोह में आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'दोनों परिवारों के साथ',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो लोग, एक कहानी। एक साधारण मुलाक़ात दोस्ती बनी, और दोस्ती एक वादा। 31 जनवरी 2027 को, अपने परिवारों और आपके आशीर्वाद के साथ, हम अपना जीवन साथ शुरू करेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',wedding:'विवाह',weddingTime:'रविवार, 31 जनवरी · दोपहर 2:00 बजे',polaris:'हॉल: पोलारिस',reception:'रिसेप्शन',receptionTime:'रविवार, 31 जनवरी · शाम 7:00 बजे',polaris2:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',call:'संपर्क :'}};
 var E={};document.querySelectorAll('[data-i]').forEach(function(el){E[el.dataset.i]=E[el.dataset.i]||el.textContent});
 $('#lang').onclick=function(){L=L==='en'?'hi':'en';window.inviteLang=L;document.documentElement.lang=L;
 document.querySelectorAll('[data-i]').forEach(function(el){el.textContent=L==='hi'?T.hi[el.dataset.i]:E[el.dataset.i]});
