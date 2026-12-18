@@ -275,6 +275,15 @@ section:nth-of-type(odd) .tl li{background:rgba(255,255,255,.28)}
 .scratch{height:108px}
 .scratch canvas{font-size:18px}
 footer .sig{color:#f0c978;text-shadow:0 1px 0 #2a1420}
+
+/* Lightweight full-width section bands: preserves the alternating palette
+   without the oversized box-shadow and clip-path repaint cost while scrolling. */
+section{position:relative;isolation:isolate;background:transparent!important;box-shadow:none!important;clip-path:none!important}
+section::before{content:"";position:absolute;z-index:-1;inset:0 calc((100vw - 100%)/-2);pointer-events:none}
+section:nth-of-type(odd)::before{background:linear-gradient(145deg,#fff7ec 0%,#f2d7ca 100%);border-top:1px solid rgba(208,162,87,.55);border-bottom:1px solid rgba(110,31,61,.14)}
+section:nth-of-type(even)::before{background:linear-gradient(145deg,#6e1f3d 0%,#3e1e2d 100%);border-top:1px solid rgba(208,162,87,.72);border-bottom:1px solid rgba(208,162,87,.32)}
+footer{position:relative;isolation:isolate;box-shadow:none!important;clip-path:none!important}
+@media (max-width:520px){.js .rv{transition-duration:.65s;transform:translateY(18px)}}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
