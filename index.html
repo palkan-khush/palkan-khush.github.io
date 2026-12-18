@@ -276,6 +276,18 @@ section:nth-of-type(odd) .tl li{background:rgba(255,255,255,.28)}
 .scratch canvas{font-size:18px}
 footer .sig{color:#f0c978;text-shadow:0 1px 0 #2a1420}
 
+/* Small luxury refinements */
+.tools #mus{position:relative;width:40px;height:40px;padding:0;display:grid;place-items:center;font-size:1.3rem;line-height:1}
+.tools #mus:not([aria-pressed="true"])::after{content:"";position:absolute;left:7px;top:17px;width:27px;height:2.5px;border-radius:3px;background:currentColor;transform:rotate(-45deg);pointer-events:none}
+.tools #mus span{display:block;transform:translateY(-1px);transition:transform .25s ease}
+.tools #mus[aria-pressed="true"] span{animation:musicNote 1.8s ease-in-out infinite}
+@keyframes musicNote{50%{transform:translateY(-2px) rotate(-4deg)}}
+.ganesh-icon{margin-bottom:13px}
+.gan{margin-top:8px;margin-bottom:20px}
+.rv.in .orn i{animation:ornDiamond .8s ease .15s both}
+@keyframes ornDiamond{from{transform:rotate(45deg) scale(.35);opacity:0}to{transform:rotate(45deg) scale(1);opacity:1}}
+@media (prefers-reduced-motion:reduce){.tools #mus[aria-pressed="true"] span,.rv.in .orn i{animation:none}}
+
 /* Lightweight full-width section bands: preserves the alternating palette
    without the oversized box-shadow and clip-path repaint cost while scrolling. */
 section{position:relative;isolation:isolate;background:transparent!important;box-shadow:none!important;clip-path:none!important}
@@ -288,7 +300,7 @@ footer{position:relative;isolation:isolate;box-shadow:none!important;clip-path:n
 <script>document.documentElement.className='js'</script>
 </head>
 <body>
-<div class="tools"><button id="mus" aria-pressed="false">Music off</button><button id="lang">हिंदी</button></div>
+<div class="tools"><button id="mus" aria-pressed="false" aria-label="Music off" title="Music off"><span aria-hidden="true">♫</span></button><button id="lang">हिंदी</button></div>
 
 <div class="cover" id="cover">
   <div class="door l"><i class="rib"></i></div><div class="door r"><i class="rib"></i></div>
@@ -373,7 +385,7 @@ var au=new Audio('SaariUmar.mp3'),synth=false;au.loop=true;au.volume=.7;au.onerr
 function synthStart(){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();ctx.resume();on=true;note();timer=setInterval(note,700);ui()}catch(e){}}
 function startMusic(){if(on)return;if(synth){synthStart();return}on=true;ui();var p=au.play();if(p&&p.catch)p.catch(function(){synth=true;on=false;startMusic()})}
 function stopMusic(){on=false;au.pause();clearInterval(timer);ui()}
-var L='en';window.inviteLang=L;function ui(){var b=$('#mus');b.textContent=(L==='hi'?(on?'संगीत चालू':'संगीत बंद'):(on?'Music on':'Music off'));b.setAttribute('aria-pressed',on)}
+var L='en';window.inviteLang=L;function ui(){var b=$('#mus'),label=L==='hi'?(on?'संगीत चालू':'संगीत बंद'):(on?'Music on':'Music off');b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',label);b.title=label}
 $('#mus').onclick=function(){on?stopMusic():startMusic()};
 var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'आपको अपने विवाह समारोह में आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'दोनों परिवारों के साथ',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो लोग, एक कहानी। एक साधारण मुलाक़ात दोस्ती बनी, और दोस्ती एक वादा। 31 जनवरी 2027 को, अपने परिवारों और आपके आशीर्वाद के साथ, हम अपना जीवन साथ शुरू करेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',wedding:'विवाह',weddingTime:'रविवार, 31 जनवरी · दोपहर 2:00 बजे',polaris:'हॉल: पोलारिस',reception:'रिसेप्शन',receptionTime:'रविवार, 31 जनवरी · शाम 7:00 बजे',polaris2:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',call:'कॉल करें'}};
 var E={};document.querySelectorAll('[data-i]').forEach(function(el){E[el.dataset.i]=E[el.dataset.i]||el.textContent});
