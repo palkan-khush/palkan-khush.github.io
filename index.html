@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
-<title>Khush &amp; Palkan – Wedding Invitation</title>
+<title>Palkan &amp; Khush – Wedding Invitation</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&display=swap">
 <style>
 :root{--bg:#fdf3ee;--ink:#4a1426;--muted:#85626d;--gold:#9a6d22;--card:#fffaf6;--line:#efd5ca;--g:#dcb468;--ivory:#f8e9dc;--wine:#5a1830;--wine2:#37091b;--rose:#d98e98;--cv:linear-gradient(#fdeee8,#f6d8d1);--cvink:#4a1426;--btnbg:#5a1830;--btnink:#fbeee3;
@@ -81,9 +81,9 @@ html{scroll-behavior:smooth}
 .show::after{content:"";position:absolute;left:0;right:0;bottom:0;height:80px;background:linear-gradient(transparent,rgba(30,6,14,.6));pointer-events:none}
 .slide{position:absolute;inset:0;opacity:0;transition:opacity 1.3s ease}
 .slide.on{opacity:1}
-.slide::before{content:"K & P";position:absolute;inset:0;display:grid;place-items:center;font:400 3.2rem "Pinyon Script",cursive;color:rgba(217,173,91,.55)}
+.slide::before{content:"P & K";position:absolute;inset:0;display:grid;place-items:center;font:400 3.2rem "Pinyon Script",cursive;color:rgba(217,173,91,.55)}
 .slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.slide:nth-child(2) img{object-position:center top}
+.slide:nth-child(2) img{object-position:center 15%}
 .dots{position:absolute;left:0;right:0;bottom:14px;z-index:3;display:flex;justify-content:center;gap:8px}
 .dots button{width:10px;height:10px;padding:0;border:0;border-radius:999px;background:rgba(246,233,210,.6);cursor:pointer;transition:width .4s,background .4s}
 .dots button.on{width:28px;background:var(--g)}
@@ -96,7 +96,7 @@ html{scroll-behavior:smooth}
 .gan{font:italic 600 1.4rem "Cormorant Garamond",serif;color:var(--gold);margin:6px 0 14px}
 .map{display:block;width:100%;height:230px;border:1.5px solid var(--gold);border-radius:8px;margin-top:16px}
 .arch-photo{position:relative;width:min(78%,260px);aspect-ratio:3/4;margin:10px auto 34px;border:2px solid var(--gold);border-radius:999px 999px 0 0;overflow:hidden;box-shadow:0 0 0 6px var(--bg),0 0 0 7.5px var(--gold);background:var(--pat),linear-gradient(135deg,#4a0f22,#2e0813)}
-.arch-photo::before{content:"K & P";position:absolute;inset:0;display:grid;place-items:center;font:400 3rem "Pinyon Script",cursive;color:rgba(217,173,91,.55)}
+.arch-photo::before{content:"P & K";position:absolute;inset:0;display:grid;place-items:center;font:400 3rem "Pinyon Script",cursive;color:rgba(217,173,91,.55)}
 .arch-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:10% center;display:block}
 .story p{text-align:center;max-width:30em;margin:0 auto;font-size:1.25rem}
 .sig{text-align:center;font:400 2.2rem "Pinyon Script",cursive;color:var(--gold);margin-top:14px}
@@ -300,6 +300,13 @@ footer .sig{color:#f0c978;text-shadow:0 1px 0 #2a1420}
 .tl li:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 footer{padding-top:62px;border-top:1px solid rgba(208,162,87,.65)}
 footer .sig{margin:20px 0 12px}
+.story p{max-width:34rem;padding:0 8px;text-align:left;font-size:1.3rem;line-height:1.85;letter-spacing:.012em;text-wrap:pretty}
+.yuanfen{max-width:34rem;margin:22px auto 26px;padding:4px 12px 2px;text-align:center;color:#6e1f3d}
+.yuanfen strong{display:block;color:#b8893e;font:600 italic 1.9rem/1.1 "Cormorant Garamond",Georgia,serif;letter-spacing:.03em}
+.yuanfen span{display:block;margin-top:7px;font:600 1.05rem/1.3 "Cormorant Garamond",Georgia,serif;letter-spacing:.04em}
+.yuanfen em{display:block;margin-top:5px;font:italic 500 1rem/1.45 "Cormorant Garamond",Georgia,serif;color:#80636a}
+.arch .muted[data-i="together"]{font-weight:700}
+.txt small[data-i="bless"]{font-weight:700}
 .muted a[href^="tel:"]{text-decoration:none}
 .hashtag{display:block;margin:40px auto 0;padding:0;color:#6e1f3d;font:600 2.2rem/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:.1em;text-align:center}
 .rv.in .orn i{animation:ornDiamond .8s ease .15s both}
@@ -329,8 +336,8 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
 
 <div class="cover" id="cover">
   <div class="door l"><i class="rib"></i></div><div class="door r"><i class="rib"></i></div>
-  <div class="txt"><small id="forGuest" data-i="bless">With the blessings of our families</small><b>Khush<span>&amp;</span>Palkan</b><span class="cover-invite" data-i="coverInvite">We cordially invite you to celebrate our wedding</span><span class="cover-date" data-i="coverDate">31 January 2027 · Faridabad</span></div>
-  <button class="bowbtn" id="bowBtn" aria-label="Open the wedding invitation"><span class="seal"><span><strong>K &amp; P</strong><small data-i="tap">Tap to open</small></span></span></button>
+  <div class="txt"><small id="forGuest" data-i="bless">With the blessings of our families</small><b>Palkan<span>&amp;</span>Khush</b><span class="cover-invite" data-i="coverInvite">We cordially invite you to celebrate our wedding</span><span class="cover-date" data-i="coverDate">31 January 2027 · Faridabad</span></div>
+  <button class="bowbtn" id="bowBtn" aria-label="Open the wedding invitation"><span class="seal"><span><strong>P &amp; K</strong><small data-i="tap">Tap to open</small></span></span></button>
 </div>
 
 <section class="hero">
@@ -338,7 +345,7 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
     <img class="ganesh-icon" src="ganesh-authentic.png" alt="Elegant seated line illustration of Lord Ganesha">
     <div class="gan" lang="sa" translate="no">श्री गणेशाय नमः</div>
     <div class="muted" data-i="together">With joy in our hearts, we invite you to celebrate with us.</div>
-    <h1>Khush<em>&amp;</em>Palkan</h1>
+    <h1>Palkan<em>&amp;</em>Khush</h1>
     <div class="orn" style="margin:14px auto 16px;max-width:160px"><i></i></div>
     <div class="scratch" id="sc"><div class="under"><span class="muted" data-i="save">Save the date</span><b data-i="date">Sunday, 31 January 2027</b></div><canvas id="cv" tabindex="0" role="button" aria-label="Scratch to reveal the wedding date. Press Enter to reveal."></canvas></div>
     <div class="muted" data-i="city">Faridabad, Haryana</div>
@@ -349,19 +356,20 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
 <section id="photos" class="rv">
   <div class="floral-corner floral-chrys" aria-hidden="true"><b>✽</b><i></i></div><div class="chapter-kicker" data-i="photoKicker">A visual chapter</div><h2 data-i="mom">A glimpse of us</h2><div class="orn"><i></i></div>
   <div class="show" id="show" role="group" aria-roledescription="carousel" aria-label="Photo gallery">
-    <div class="slide"><img src="image1.png" alt="Khush and Palkan" onerror="this.style.display='none'"></div>
-    <div class="slide"><img src="image2.png" alt="Khush and Palkan" onerror="this.style.display='none'"></div>
-    <div class="slide"><img src="image3.png" alt="Khush and Palkan" onerror="this.style.display='none'"></div>
-    <div class="slide"><img src="image4.png" alt="Khush and Palkan" onerror="this.style.display='none'"></div>
+    <div class="slide"><img src="image1.png" alt="Palkan and Khush" onerror="this.style.display='none'"></div>
+    <div class="slide"><img src="image2.png" alt="Palkan and Khush" onerror="this.style.display='none'"></div>
+    <div class="slide"><img src="image3.png" alt="Palkan and Khush" onerror="this.style.display='none'"></div>
+    <div class="slide"><img src="image4.png" alt="Palkan and Khush" onerror="this.style.display='none'"></div>
     <div class="dots" id="dots"></div>
   </div>
 </section>
 
 <section class="rv story">
   <div class="floral-corner floral-calendula" aria-hidden="true"><b>✺</b><i></i></div><div class="chapter-kicker" data-i="storyKicker">How it began</div><h2 data-i="story">Our beginning</h2><div class="orn"><i></i></div>
-  <div class="arch-photo"><img src="BeginingImage.png" alt="Illustrated portrait of Khush and Palkan" onerror="this.style.display='none'"></div>
+  <div class="yuanfen" aria-label="Yuánfèn: Fateful coincidence; predestined affinity." translate="no"><strong>Yuánfèn</strong><span>Fateful coincidence; predestined affinity.</span><em>The unseen thread that brings the right people—and the right moments—together.</em></div>
+  <div class="arch-photo"><img src="BeginingImage.png" alt="Illustrated portrait of Palkan and Khush" onerror="this.style.display='none'"></div>
   <p data-i="storyp">Two hearts, one concert, and a little nudge from destiny. What began as a chance encounter through a mutual friend soon blossomed into conversations, shared melodies, endless dancing, and a connection neither of us had anticipated. We went there simply to enjoy the music, little knowing that amidst all the songs and dancing, we would find the melody of our lives in each other.</p>
-  <div class="sig">Khush &amp; Palkan</div>
+  <div class="sig">Palkan &amp; Khush</div>
 </section>
 
 <section class="rv">
@@ -370,9 +378,8 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
   <div class="venue"><div class="muted" data-i="at">All celebrations are at</div><h3>Golden Galaxy Hotels &amp; Resorts</h3><div class="muted" data-i="address">41.5 Milestone, NH-19 (Delhi Mathura Road),<br>Faridabad, Haryana</div><div class="venue-photo-wrap"><img class="venue-photo" src="venue-golden-galaxy.jpg" alt="Golden Galaxy Hotels &amp; Resorts entrance" loading="lazy"><span class="venue-credit">Venue image via <a href="https://www.makemytrip.com/hotels/golden_galaxy_hotel_resorts-details-faridabad.html" target="_blank" rel="noopener">MakeMyTrip</a></span></div><a href="https://www.google.com/maps?ftid=0x390cda22f2680bcf:0xc57b0ab441ca9418" target="_blank" rel="noopener" data-i="dir">Click here for Directions</a></div>
   <ul class="tl">
     <li><h3 data-i="haldi">Haldi</h3><div data-i="haldiTime">Saturday, 30 January · 12:00 PM</div><div class="muted" data-i="terra">Hall: Terra&amp;Pool</div></li>
-    <li><h3 data-i="promise">A Promise to Forever</h3><div class="sub" data-i="ring">Ring Ceremony</div><div data-i="ringTime">Saturday, 30 January · 7:00 PM</div><div class="muted" data-i="terra2">Hall: Terra&amp;Pool</div></li>
-    <li><h3 data-i="vivah">Shubh Vivah</h3><div class="sub" data-i="wedding">Wedding</div><div data-i="weddingTime">Sunday, 31 January · 2:00 PM</div><div class="muted" data-i="polaris">Hall: Polaris</div></li>
-    <li><h3 data-i="reception">Reception</h3><div data-i="receptionTime">Sunday, 31 January · 7:00 PM</div><div class="muted" data-i="polaris2">Hall: Polaris</div></li>
+    <li><h3 data-i="promise">A Promise to Forever</h3><div class="sub" data-i="ring">Ring Ceremony &amp; Cocktail</div><div data-i="ringTime">Saturday, 30 January · 7:00 PM</div><div class="muted" data-i="terra2">Hall: Terra&amp;Pool</div></li>
+    <li><h3 data-i="vivah">Shubh Vivah</h3><div data-i="weddingDate">Sunday, 31 January 2027</div><div class="sub" data-i="pheras">Pheras · 4:00 PM</div><div class="sub" data-i="dinner">Dinner · 7:00 PM</div><div class="muted" data-i="polaris">Hall: Polaris</div></li>
   </ul>
 </section>
 
@@ -414,7 +421,7 @@ function startMusic(){if(on)return;if(synth){synthStart();return}on=true;ui();va
 function stopMusic(){on=false;au.pause();clearInterval(timer);ui()}
 var L='en';window.inviteLang=L;function ui(){var b=$('#mus'),label=L==='hi'?(on?'संगीत चालू':'संगीत बंद'):(on?'Music on':'Music off');b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',label);b.title=label}
 $('#mus').onclick=function(){on?stopMusic():startMusic()};
-var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'हम आपको अपने विवाह समारोह में सादर आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'हर्ष और उल्लास के साथ, हम आपको अपने इस विशेष अवसर पर आमंत्रित करते हैं।',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो दिल, एक संगीत समारोह और किस्मत की एक प्यारी-सी दस्तक। एक पारस्परिक मित्र के माध्यम से हुई आकस्मिक मुलाक़ात जल्द ही बातचीत, साझा धुनों, अंतहीन नृत्य और ऐसे जुड़ाव में बदल गई जिसकी हमने कल्पना भी नहीं की थी। हम वहाँ बस संगीत का आनंद लेने गए थे; हमें क्या पता था कि गीतों और नृत्य के बीच हम एक-दूसरे में अपने जीवन की धुन खोज लेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',wedding:'विवाह',weddingTime:'रविवार, 31 जनवरी · दोपहर 2:00 बजे',polaris:'हॉल: पोलारिस',reception:'रिसेप्शन',receptionTime:'रविवार, 31 जनवरी · शाम 7:00 बजे',polaris2:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',groomContact:'दूल्हे पक्ष का संपर्क :',brideContact:'दुल्हन पक्ष का संपर्क :'}};
+var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'हम आपको अपने विवाह समारोह में सादर आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'हर्ष और उल्लास के साथ, हम आपको अपने इस विशेष अवसर पर आमंत्रित करते हैं।',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो दिल, एक संगीत समारोह और किस्मत की एक प्यारी-सी दस्तक। एक पारस्परिक मित्र के माध्यम से हुई आकस्मिक मुलाक़ात जल्द ही बातचीत, साझा धुनों, अंतहीन नृत्य और ऐसे जुड़ाव में बदल गई जिसकी हमने कल्पना भी नहीं की थी। हम वहाँ बस संगीत का आनंद लेने गए थे; हमें क्या पता था कि गीतों और नृत्य के बीच हम एक-दूसरे में अपने जीवन की धुन खोज लेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह और कॉकटेल',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',weddingDate:'रविवार, 31 जनवरी 2027',pheras:'फेरे · शाम 4:00 बजे',dinner:'रात्रिभोज · शाम 7:00 बजे',polaris:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',groomContact:'दूल्हे पक्ष का संपर्क :',brideContact:'दुल्हन पक्ष का संपर्क :'}};
 var E={};document.querySelectorAll('[data-i]').forEach(function(el){E[el.dataset.i]=E[el.dataset.i]||el.textContent});
 $('#lang').onclick=function(){L=L==='en'?'hi':'en';window.inviteLang=L;document.documentElement.lang=L;
 document.querySelectorAll('[data-i]').forEach(function(el){el.textContent=L==='hi'?T.hi[el.dataset.i]:E[el.dataset.i]});
