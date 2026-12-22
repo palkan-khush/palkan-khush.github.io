@@ -299,6 +299,7 @@ footer .sig{color:#f0c978;text-shadow:0 1px 0 #2a1420}
 .tl li:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 footer{padding-top:62px;border-top:1px solid rgba(208,162,87,.65)}
 footer .sig{margin:20px 0 12px}
+.muted a[href^="tel:"]{text-decoration:none}
 .hashtag{display:block;margin:40px auto 0;padding:0;color:#6e1f3d;font:600 2.2rem/1.2 "Cormorant Garamond",Georgia,serif;letter-spacing:.1em;text-align:center}
 .rv.in .orn i{animation:ornDiamond .8s ease .15s both}
 @keyframes ornDiamond{from{transform:rotate(45deg) scale(.35);opacity:0}to{transform:rotate(45deg) scale(1);opacity:1}}
@@ -358,7 +359,7 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
 <section class="rv story">
   <div class="floral-corner floral-calendula" aria-hidden="true"><b>✺</b><i></i></div><div class="chapter-kicker" data-i="storyKicker">How it began</div><h2 data-i="story">Our beginning</h2><div class="orn"><i></i></div>
   <div class="arch-photo"><img src="BeginingImage.png" alt="Illustrated portrait of Khush and Palkan" onerror="this.style.display='none'"></div>
-  <p data-i="storyp">Two people, one story. What began as a simple hello grew into friendship, and friendship into a promise. On 31 January 2027, surrounded by our families and your blessings, we begin our forever together.</p>
+  <p data-i="storyp">Two hearts, one concert, and a little nudge from destiny. What began as a chance encounter through a mutual friend soon blossomed into conversations, shared melodies, endless dancing, and a connection neither of us had anticipated. We went there simply to enjoy the music, little knowing that amidst all the songs and dancing, we would find the melody of our lives in each other.</p>
   <div class="sig">Khush &amp; Palkan</div>
 </section>
 
@@ -384,7 +385,7 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
   <div class="orn"><i></i></div>
   <div class="floral-corner floral-dahlia" aria-hidden="true"><b>❋</b><i></i></div>
   <div class="sig" data-i="see">See you there…</div>
-  <div class="muted"><span data-i="footer1">We can’t wait to celebrate with you.</span><br><span data-i="footer2">With love, the Virmani and Gupta families</span><br><span data-i="call">Contact :</span> <a href="tel:+919582421360">+91 95824 21360</a></div>
+  <div class="muted"><span data-i="footer1">We can’t wait to celebrate with you.</span><br><span data-i="footer2">With love, the Virmani and Gupta families</span><br><span data-i="groomContact">Contact (Groom side) :</span> <a href="tel:+919555736153">+91-9555736153</a><br><span data-i="brideContact">Contact (Bride side) :</span> <a href="tel:+919810110888">+91-9810110888</a></div>
 </footer>
 
 <script>
@@ -412,7 +413,7 @@ function startMusic(){if(on)return;if(synth){synthStart();return}on=true;ui();va
 function stopMusic(){on=false;au.pause();clearInterval(timer);ui()}
 var L='en';window.inviteLang=L;function ui(){var b=$('#mus'),label=L==='hi'?(on?'संगीत चालू':'संगीत बंद'):(on?'Music on':'Music off');b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',label);b.title=label}
 $('#mus').onclick=function(){on?stopMusic():startMusic()};
-var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'हम आपको अपने विवाह समारोह में सादर आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'हर्ष और उल्लास के साथ, हम आपको अपने इस विशेष अवसर पर आमंत्रित करते हैं।',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो लोग, एक कहानी। एक साधारण मुलाक़ात दोस्ती बनी, और दोस्ती एक वादा। 31 जनवरी 2027 को, अपने परिवारों और आपके आशीर्वाद के साथ, हम अपना जीवन साथ शुरू करेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',wedding:'विवाह',weddingTime:'रविवार, 31 जनवरी · दोपहर 2:00 बजे',polaris:'हॉल: पोलारिस',reception:'रिसेप्शन',receptionTime:'रविवार, 31 जनवरी · शाम 7:00 बजे',polaris2:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',call:'संपर्क :'}};
+var T={hi:{bless:'अपने परिवारों के आशीर्वाद के साथ',coverInvite:'हम आपको अपने विवाह समारोह में सादर आमंत्रित करते हैं',coverDate:'31 जनवरी 2027 · फरीदाबाद',tap:'खोलने के लिए टैप करें',together:'हर्ष और उल्लास के साथ, हम आपको अपने इस विशेष अवसर पर आमंत्रित करते हैं।',count:'उलटी गिनती',countKicker:'दिन पास आ रहे हैं',prog:'विवाह समारोह',progKicker:'उत्सवों से भरा सप्ताह',where:'जहाँ हम मिलेंगे',dir:'रास्ता देखने के लिए यहाँ क्लिक करें',mom:'हमारी एक झलक',photoKicker:'तस्वीरों में हमारी कहानी',gan:'श्री गणेशाय नमः',story:'हमारी शुरुआत',storyKicker:'जहाँ से सब शुरू हुआ',storyp:'दो दिल, एक संगीत समारोह और किस्मत की एक प्यारी-सी दस्तक। एक पारस्परिक मित्र के माध्यम से हुई आकस्मिक मुलाक़ात जल्द ही बातचीत, साझा धुनों, अंतहीन नृत्य और ऐसे जुड़ाव में बदल गई जिसकी हमने कल्पना भी नहीं की थी। हम वहाँ बस संगीत का आनंद लेने गए थे; हमें क्या पता था कि गीतों और नृत्य के बीच हम एक-दूसरे में अपने जीवन की धुन खोज लेंगे।',at:'सभी समारोह यहाँ हैं',save:'तारीख़ याद रखें',date:'रविवार, 31 जनवरी 2027',city:'फरीदाबाद, हरियाणा',address:'41.5 माइलस्टोन, एनएच-19 (दिल्ली मथुरा रोड), फरीदाबाद, हरियाणा',haldi:'हल्दी',haldiTime:'शनिवार, 30 जनवरी · दोपहर 12:00 बजे',terra:'हॉल: टेरा एंड पूल',promise:'हमेशा के लिए एक वादा',ring:'सगाई समारोह',ringTime:'शनिवार, 30 जनवरी · शाम 7:00 बजे',terra2:'हॉल: टेरा एंड पूल',vivah:'शुभ विवाह',wedding:'विवाह',weddingTime:'रविवार, 31 जनवरी · दोपहर 2:00 बजे',polaris:'हॉल: पोलारिस',reception:'रिसेप्शन',receptionTime:'रविवार, 31 जनवरी · शाम 7:00 बजे',polaris2:'हॉल: पोलारिस',days:'दिन',hours:'घंटे',minutes:'मिनट',seconds:'सेकंड',see:'वहाँ मिलते हैं…',footer1:'हम आपके साथ जश्न मनाने का इंतज़ार नहीं कर सकते।',footer2:'प्रेम सहित, विरमानी और गुप्ता परिवार',groomContact:'दूल्हे पक्ष का संपर्क :',brideContact:'दुल्हन पक्ष का संपर्क :'}};
 var E={};document.querySelectorAll('[data-i]').forEach(function(el){E[el.dataset.i]=E[el.dataset.i]||el.textContent});
 $('#lang').onclick=function(){L=L==='en'?'hi':'en';window.inviteLang=L;document.documentElement.lang=L;
 document.querySelectorAll('[data-i]').forEach(function(el){el.textContent=L==='hi'?T.hi[el.dataset.i]:E[el.dataset.i]});
