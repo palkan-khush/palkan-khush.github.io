@@ -269,7 +269,7 @@ section:nth-of-type(odd) .tl li{background:rgba(255,255,255,.28)}
 .floral-corner::after{transform:rotate(34deg) scaleX(-1)}
 .floral-chrys b{font-size:1.75rem}.floral-calendula b{font-size:1.5rem}.floral-dahlia b{font-size:1.9rem}
 .txt b{font-size:clamp(2.85rem,14vw,4.05rem)}
-.txt .cover-invite{display:block;font-size:1.24rem;line-height:1.16;max-width:300px;margin-top:20px}.txt .cover-date{display:block;font-size:1.04rem;line-height:1.2;margin-top:11px}
+.txt .cover-invite{display:block;font-size:1.45rem;line-height:1.16;max-width:320px;margin:20px auto 0}
 .arch{max-width:390px;padding:56px 24px 42px}
 .arch h1{font-size:clamp(3rem,13vw,4.25rem);margin:8px 0}
 .seal strong{font-size:2.08rem;letter-spacing:0;white-space:nowrap;transform:scale(.9)}
@@ -327,6 +327,10 @@ footer{position:relative;isolation:isolate;box-shadow:none!important;clip-path:n
 html{color-scheme:light;background:#3e1e2d;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 :root,:root[data-theme="dark"]{color-scheme:light;--bg:#3e1e2d;--ink:#fff4e7;--muted:#d7b8b0;--gold:#d0a257;--card:#fff8ee;--line:#d9b36e;--wine:#6e1f3d;--wine2:#fff4e7;--btnbg:#d0a257;--btnink:#3e1e2d;--cv:linear-gradient(135deg,#6b203b 0%,#421d30 100%);--cvink:#fff8ee}
 body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.txt{top:13%}
+.txt small{font-size:1.12rem}
+.txt .cover-invite{font-size:1.34rem;margin-top:17px}
+.rib,.bowbtn{top:60%}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
@@ -336,7 +340,7 @@ body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smooth
 
 <div class="cover" id="cover">
   <div class="door l"><i class="rib"></i></div><div class="door r"><i class="rib"></i></div>
-  <div class="txt"><small id="forGuest" data-i="bless">With the blessings of our families</small><b>Palkan<span>&amp;</span>Khush</b><span class="cover-invite" data-i="coverInvite">We cordially invite you to celebrate our wedding</span><span class="cover-date" data-i="coverDate">31 January 2027 · Faridabad</span></div>
+  <div class="txt"><small id="forGuest" data-i="bless">With the blessings of our families</small><b>Palkan<span>&amp;</span>Khush</b><span class="cover-invite" data-i="coverInvite">We cordially invite you to celebrate our wedding</span></div>
   <button class="bowbtn" id="bowBtn" aria-label="Open the wedding invitation"><span class="seal"><span><strong>P &amp; K</strong><small data-i="tap">Tap to open</small></span></span></button>
 </div>
 
