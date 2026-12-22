@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
 <title>Khush &amp; Palkan – Wedding Invitation</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&display=swap">
 <style>
@@ -312,6 +313,11 @@ section:nth-of-type(odd)::before{background-image:radial-gradient(rgba(110,31,61
 section:nth-of-type(even)::before{background:linear-gradient(145deg,#6e1f3d 0%,#3e1e2d 100%);border-top:1px solid rgba(208,162,87,.72);border-bottom:1px solid rgba(208,162,87,.32)}
 footer{position:relative;isolation:isolate;box-shadow:none!important;clip-path:none!important}
 @media (max-width:520px){.js .rv{transition-duration:.65s;transform:translateY(18px)}}
+
+/* Fixed invitation theme: do not inherit the visitor's system dark mode. */
+html{color-scheme:light;background:#3e1e2d;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+:root,:root[data-theme="dark"]{color-scheme:light;--bg:#3e1e2d;--ink:#fff4e7;--muted:#d7b8b0;--gold:#d0a257;--card:#fff8ee;--line:#d9b36e;--wine:#6e1f3d;--wine2:#fff4e7;--btnbg:#d0a257;--btnink:#3e1e2d;--cv:linear-gradient(135deg,#6b203b 0%,#421d30 100%);--cvink:#fff8ee}
+body{font-synthesis:none;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 </style>
 <script>document.documentElement.className='js'</script>
 </head>
